@@ -122,3 +122,15 @@
 | **Proton Mail · Proton VPN** | [hxreborn patches](https://github.com/hxreborn/morphe-patches) | Plus Viber, BeReal, MovieBox and more |
 
 Get [Morphe Manager](https://morphe.software) first, then add each source via *Add source* (`morphe.software/add-source?github=<owner>/<repo>`).
+
+## Credits
+
+None of this is my work — I just collected what I use and what replaces Big Tech. Huge thanks to everyone building and maintaining the projects linked here. Special credit to the Android patching side:
+
+- [Morphe](https://morphe.software/) and the [morphe-patches](https://github.com/MorpheApp/morphe-patches) / [morphe-manager](https://github.com/MorpheApp/morphe-manager) maintainers
+- [bearinmind patches](https://github.com/bearinmindcat/morphe-patches) — Ungoogled Maps, Gmail, Google Photos, Translate, Waze, TikTok, Samsung apps
+- [browzomje patches](https://github.com/browzomje/browzomje-patches) — Pinterest
+- [Piko](https://github.com/crimera/piko) — X / Twitter, Instagram
+- [HushGram](https://github.com/SysAdminDoc/HushGram) and [HushFeed](https://github.com/SysAdminDoc/HushFeed)
+- [hxreborn patches](https://github.com/hxreborn/morphe-patches) and [Gboard patches](https://github.com/jasonwu1994/Gboard-patches)
+- Every developer behind the apps, distros, browsers, self-hosted software and patch sources linked above
