@@ -10,7 +10,7 @@
 |---|---|---|
 | **Android / ChromeOS** | **Linux** — [CachyOS](https://cachyos.org/) ([my setup](https://github.com/El3ubid/linux-setup)) · [Bazzite](https://bazzite.gg/) · [Fedora](https://fedoraproject.org/) · [Linux Mint](https://linuxmint.com/) · [Zorin OS](https://zorin.com/os/) — or Windows with [hardening & optimization](https://github.com/El3ubid/windows-setup) | |
 | **Google Public DNS** | [Cloudflare 1.1.1.1](https://1.1.1.1/) · [AdGuard DNS](https://adguard-dns.io/) · [AdGuard Home](https://adguard.com/adguard-home.html) (self-hosted) | |
-| **Google Chrome** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Ardia](https://ardia.app/) · [Helium](https://helium.computer/) | |
+| **Google Chrome** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Brave Origin](https://brave.com/origin/) (free for Linux users) · [Ardia](https://ardia.app/) · [Helium](https://helium.computer/) | |
 | **Gemini** | [DeepSeek](https://chat.deepseek.com/) · [OpenCode](https://opencode.ai/) (coding agent) · [Proton Lumo](https://lumo.proton.me/) · [Duck.ai](https://duck.ai/) · [Brave Leo](https://brave.com/leo/) | |
 | **Gmail** | [Proton Mail](https://proton.me/mail) · [Tuta Mail](https://tuta.com/) | |
 | **Google Calendar** | [Proton Calendar](https://proton.me/calendar) · [Tuta Calendar](https://tuta.com/calendar) · [Fossify Calendar](https://fossify.org/) (Android) | |
@@ -25,7 +25,7 @@
 | **Google Contacts** | [Fossify Contacts](https://fossify.org/) · Nextcloud Contacts | |
 | **Google Messages (SMS)** | [Fossify Messages](https://fossify.org/) · [Signal](https://signal.org/) | |
 | **Google Authenticator (2FA)** | [Ente Auth](https://ente.io/auth/) · [Aegis Authenticator](https://getaegis.app/) · [Proton Authenticator](https://proton.me/authenticator) | |
-| **Google Password Manager** | [Bitwarden](https://bitwarden.com/) · [Vaultwarden](https://github.com/dani-garcia/vaultwarden) (self-hosted) · [KeePassXC](https://keepassxc.org/) | |
+| **Google Password Manager** | [Proton Pass](https://proton.me/pass/) · [Bitwarden](https://bitwarden.com/) · [Vaultwarden](https://github.com/dani-garcia/vaultwarden) (self-hosted) · [KeePassXC](https://keepassxc.org/) | |
 | **Google Translate** | [Proton Translate](https://translate.proton.me/) · [LibreTranslate](https://libretranslate.com/) (self-hosted) | |
 | **Google Meet / Chat** | [Jitsi Meet](https://jitsi.org/) (self-hosted) · [Element / Matrix](https://element.io/) | |
 | **Google Home / Assistant** | [Home Assistant](https://www.home-assistant.io/) (self-hosted) | |
@@ -40,7 +40,7 @@
 | **Microsoft 365 (Word, Excel, PowerPoint)** | [WordCraft](https://github.com/storytold/wordcraft) · [LibreOffice](https://www.libreoffice.org/) · [ONLYOFFICE](https://www.onlyoffice.com/) · [Fossify Documents](https://fossify.org/) (Android) | |
 | **Outlook / Hotmail** | [Proton Mail](https://proton.me/mail) · [Tuta Mail](https://tuta.com/) | |
 | **OneDrive** | [Nextcloud](https://nextcloud.com/) (self-hosted) · [Proton Drive](https://proton.me/drive) · [Tuta Drive](https://tuta.com/drive) | |
-| **Microsoft Edge** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Ardia](https://ardia.app/) · [Helium](https://helium.computer/) | |
+| **Microsoft Edge** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Brave Origin](https://brave.com/origin/) (free for Linux users) · [Ardia](https://ardia.app/) · [Helium](https://helium.computer/) | |
 | **Bing / Copilot** | [SearXNG](https://docs.searxng.org/) (self-hosted) · [Brave Search](https://search.brave.com/) · [DuckDuckGo](https://duckduckgo.com/) · [DeepSeek](https://chat.deepseek.com/) · [OpenCode](https://opencode.ai/) · [Proton Lumo](https://lumo.proton.me/) · [Duck.ai](https://duck.ai/) · [Brave Leo](https://brave.com/leo/) | |
 | **OneNote** | [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Logseq](https://logseq.com/) | |
 | **Microsoft To Do** | [Vikunja](https://vikunja.io/) (self-hosted) · [Tasks.org](https://tasks.org/) | |
@@ -54,4 +54,6 @@
 
 | Big Tech | Replacement | Notes |
 |---|---|---|
+| **Adobe Creative Cloud** | [ArtCraft](https://getartcraft.com/) apps — [PhotoCraft](https://getartcraft.com/apps/photocraft) · [LightCraft](https://getartcraft.com/apps/lightcraft) · [VectorCraft](https://getartcraft.com/apps/vectorcraft) · [DesignCraft](https://getartcraft.com/apps/designcraft) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [EffectCraft](https://getartcraft.com/apps/effectcraft) · [SoundCraft](https://getartcraft.com/apps/soundcraft) · [PdfCraft](https://getartcraft.com/apps/pdfcraft) | Photoshop, Lightroom, Illustrator, InDesign, Premiere Pro, After Effects, Audition, Acrobat |
+| **CapCut** | [Concat](https://concat.app/) | Video editor |
 | **Discord** | [Fluxer](https://fluxer.app/) | |
