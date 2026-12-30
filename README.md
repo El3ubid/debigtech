@@ -94,7 +94,7 @@
 | **Android app store** | [Obtainium](https://github.com/ImranR98/Obtainium) | Gets app updates straight from GitHub releases |
 | **Download manager** | [AB Download Manager](https://abdownloadmanager.com/) · [GitHub](https://github.com/amir1376/ab-download-manager) | Desktop download manager with browser integration |
 | **YouTube / Invidious frontend** | [Materialious](https://github.com/Materialious/Materialious) | Material design client for YouTube & Invidious ([F-Droid](https://f-droid.org/packages/us.materialio.app/)) |
-| **Twitch** | [Xtra](https://github.com/AndreyAsadchy/Xtra) | Twitch player/browser for Android — ⚠️ last release 2021 (unmaintained, may break) |
+| **Twitch** | [Xtra](https://github.com/crackededed/Xtra) | Twitch player/browser for Android — actively maintained fork (latest release 2026-12-29; the original AndreyAsadchy/Xtra repo is archived) |
 | **Keyboard** | [WM Keyboard](https://wmkeyboard.app/) · [GitHub](https://github.com/wasi-master/wmkeyboard) | Privacy-first Android keyboard — offline, 600+ languages, themes, addons |
 | **Image tool** | [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | Advanced image editing — crop, filters, OCR, upscaling and much more |
 | **File manager** | [MiXplorer](https://mixplorer.com/) | Best file manager IMO (Android) |
