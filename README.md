@@ -21,19 +21,16 @@
 | **Google Search** | [SearXNG](https://docs.searxng.org/) (self-hosted) · [Brave Search](https://search.brave.com/) · [DuckDuckGo](https://duckduckgo.com/) | DuckDuckGo results come from Bing |
 | **YouTube** | [Invidious](https://invidious.io/) (self-hosted) · [Flow / FlowTube](https://github.com/Flow-Tube/Flow-Desktop) · [StreamTube](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | |
 | **Google Drive** | [Proton Drive](https://proton.me/drive) · [Tuta Drive](https://tuta.com/drive) · [Nextcloud](https://nextcloud.com/) (self-hosted) | |
-
-### Still on Google
-
-- [ ] **Google Keep (notes)** → [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Fossify Notes](https://fossify.org/) · Nextcloud Notes
-- [ ] **Google Contacts** → [Fossify Contacts](https://fossify.org/) · Nextcloud Contacts
-- [ ] **Google Messages (SMS)** → [Fossify Messages](https://fossify.org/) · [Signal](https://signal.org/)
-- [ ] **Google Authenticator (2FA)** → [Ente Auth](https://ente.io/auth/) · [Aegis Authenticator](https://getaegis.app/) · [Proton Authenticator](https://proton.me/authenticator)
-- [ ] **Google Password Manager** → [Bitwarden](https://bitwarden.com/) · [Vaultwarden](https://github.com/dani-garcia/vaultwarden) (self-hosted) · [KeePassXC](https://keepassxc.org/)
-- [ ] **Google Translate** → [LibreTranslate](https://libretranslate.com/) (self-hosted)
-- [ ] **Google Meet / Chat** → [Jitsi Meet](https://jitsi.org/) (self-hosted) · [Element / Matrix](https://element.io/)
-- [ ] **Google Home / Assistant** → [Home Assistant](https://www.home-assistant.io/) (self-hosted)
-- [ ] **Google News / Discover** → [FreshRSS](https://freshrss.org/) (self-hosted) · [Miniflux](https://miniflux.app/)
-- [ ] **YouTube Music / Podcasts** → [Navidrome](https://www.navidrome.org/) (self-hosted) · [Jellyfin](https://jellyfin.org/) · [AntennaPod](https://antennapod.org/)
+| **Google Keep (notes)** | [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Fossify Notes](https://fossify.org/) · Nextcloud Notes | |
+| **Google Contacts** | [Fossify Contacts](https://fossify.org/) · Nextcloud Contacts | |
+| **Google Messages (SMS)** | [Fossify Messages](https://fossify.org/) · [Signal](https://signal.org/) | |
+| **Google Authenticator (2FA)** | [Ente Auth](https://ente.io/auth/) · [Aegis Authenticator](https://getaegis.app/) · [Proton Authenticator](https://proton.me/authenticator) | |
+| **Google Password Manager** | [Bitwarden](https://bitwarden.com/) · [Vaultwarden](https://github.com/dani-garcia/vaultwarden) (self-hosted) · [KeePassXC](https://keepassxc.org/) | |
+| **Google Translate** | [Proton Translate](https://translate.proton.me/) · [LibreTranslate](https://libretranslate.com/) (self-hosted) | |
+| **Google Meet / Chat** | [Jitsi Meet](https://jitsi.org/) (self-hosted) · [Element / Matrix](https://element.io/) | |
+| **Google Home / Assistant** | [Home Assistant](https://www.home-assistant.io/) (self-hosted) | |
+| **Google News / Discover** | [FreshRSS](https://freshrss.org/) (self-hosted) · [Miniflux](https://miniflux.app/) | |
+| **YouTube Music / Podcasts** | [Limusic](https://limusic.app/) · [Flow (YouTube Music)](https://github.com/Flow-Tube/Flow-Desktop) · [Navidrome](https://www.navidrome.org/) (self-hosted) · [Jellyfin](https://jellyfin.org/) · [AntennaPod](https://antennapod.org/) | |
 
 ## De-Microsoft
 
@@ -45,25 +42,16 @@
 | **OneDrive** | [Nextcloud](https://nextcloud.com/) (self-hosted) · [Proton Drive](https://proton.me/drive) · [Tuta Drive](https://tuta.com/drive) | |
 | **Microsoft Edge** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Ardia](https://ardia.app/) · [Helium](https://helium.computer/) | |
 | **Bing / Copilot** | [SearXNG](https://docs.searxng.org/) (self-hosted) · [Brave Search](https://search.brave.com/) · [DuckDuckGo](https://duckduckgo.com/) · [DeepSeek](https://chat.deepseek.com/) · [OpenCode](https://opencode.ai/) · [Proton Lumo](https://lumo.proton.me/) · [Duck.ai](https://duck.ai/) · [Brave Leo](https://brave.com/leo/) | |
+| **OneNote** | [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Logseq](https://logseq.com/) | |
+| **Microsoft To Do** | [Vikunja](https://vikunja.io/) (self-hosted) · [Tasks.org](https://tasks.org/) | |
+| **Teams** | [Element / Matrix](https://element.io/) · [Jitsi Meet](https://jitsi.org/) (self-hosted) · [Zulip](https://zulip.com/) (self-hosted) | |
+| **Microsoft Authenticator** | [Ente Auth](https://ente.io/auth/) · [Aegis Authenticator](https://getaegis.app/) | |
+| **VS Code / Visual Studio** | [VSCodium](https://vscodium.com/) · [Zed](https://zed.dev/) · [Neovim](https://neovim.io/) | |
+| **Skype** | [Signal](https://signal.org/) · [Element / Matrix](https://element.io/) · [Jitsi Meet](https://jitsi.org/) | |
+| **PowerShell / Windows Terminal** | foot + fish on Linux (already what I use) | |
 
-### Still on Microsoft
+## More Big Tech
 
-- [ ] **OneNote** → [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Logseq](https://logseq.com/)
-- [ ] **Microsoft To Do** → [Vikunja](https://vikunja.io/) (self-hosted) · [Tasks.org](https://tasks.org/)
-- [ ] **Teams** → [Element / Matrix](https://element.io/) · [Jitsi Meet](https://jitsi.org/) (self-hosted) · [Zulip](https://zulip.com/) (self-hosted)
-- [ ] **Microsoft Authenticator** → [Ente Auth](https://ente.io/auth/) · [Aegis Authenticator](https://getaegis.app/)
-- [ ] **VS Code / Visual Studio** → [VSCodium](https://vscodium.com/) · [Zed](https://zed.dev/) · [Neovim](https://neovim.io/)
-- [ ] **Skype** → [Signal](https://signal.org/) · [Element / Matrix](https://element.io/) · [Jitsi Meet](https://jitsi.org/)
-- [ ] **PowerShell / Windows Terminal** → foot + fish on Linux (already what I use)
-
-## More Big Tech (to do)
-
-- [ ] **WhatsApp / Messenger / Instagram** → [Signal](https://signal.org/) · [Element / Matrix](https://element.io/) · [Pixelfed](https://pixelfed.org/)
-- [ ] **X / Twitter** → [Mastodon](https://joinmastodon.org/)
-- [ ] **Reddit** → [Lemmy](https://join-lemmy.org/)
-- [ ] **Discord / Slack** → [Revolt](https://revolt.chat/) · [Element / Matrix](https://element.io/) · [Zulip](https://zulip.com/) (self-hosted)
-- [ ] **Spotify** → [Navidrome](https://www.navidrome.org/) (self-hosted) · [Jellyfin](https://jellyfin.org/) (self-hosted)
-- [ ] **Netflix / streaming** → [Jellyfin](https://jellyfin.org/) (self-hosted, own media)
-- [ ] **Dropbox** → [Nextcloud](https://nextcloud.com/) (self-hosted)
-- [ ] **Notion** → [Obsidian](https://obsidian.md/) · [AppFlowy](https://appflowy.io/) · [Anytype](https://anytype.io/)
-- [ ] **GitHub** → [Forgejo](https://forgejo.org/) (self-hosted) · [Codeberg](https://codeberg.org/)
+| Big Tech | Replacement | Notes |
+|---|---|---|
+| **Discord** | [Fluxer](https://fluxer.app/) | |
