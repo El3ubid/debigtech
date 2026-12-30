@@ -13,17 +13,17 @@
 | **Google Chrome** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Brave Origin](https://brave.com/origin/) (free for Linux users) · [Ardia](https://ardia.app/) (alpha, usable) · [Helium](https://helium.computer/) | |
 | **Gemini** | [DeepSeek](https://chat.deepseek.com/) · [OpenCode](https://opencode.ai/) (coding agent) · [Proton Lumo](https://lumo.proton.me/) · [Duck.ai](https://duck.ai/) · [Brave Leo](https://brave.com/leo/) | |
 | **Gmail** | [Proton Mail](https://proton.me/mail) · [Tuta Mail](https://tuta.com/) | |
-| **Google Calendar** | [Proton Calendar](https://proton.me/calendar) · [Tuta Calendar](https://tuta.com/calendar) · [Fossify Calendar](https://fossify.org/) (Android) | |
-| **Google Docs** | [WordCraft](https://github.com/storytold/wordcraft) · [LibreOffice](https://www.libreoffice.org/) · [ONLYOFFICE](https://www.onlyoffice.com/) · [Fossify Documents](https://fossify.org/) (Android) | |
+| **Google Calendar** | [Proton Calendar](https://proton.me/calendar) · [Tuta Calendar](https://tuta.com/calendar) · [Fossify Calendar](https://f-droid.org/packages/org.fossify.calendar/) (Android) | |
+| **Google Docs** | [WordCraft](https://github.com/storytold/wordcraft) · [LibreOffice](https://www.libreoffice.org/) · [ONLYOFFICE](https://www.onlyoffice.com/) · [Fossify Documents](https://f-droid.org/packages/org.fossify.documents/) (Android) | |
 | **Google Maps** | Modified [Morphe](https://morphe.software/) patch — [bearinmind patches: Ungoogled Maps](https://github.com/bearinmindcat/morphe-patches) on Android (40 patches; supports MicroG-RE) · web app in browser: [OpenStreetMap](https://www.openstreetmap.org/) | |
 | **Google Photos** | [Ente Photos](https://ente.io/) · [Immich](https://immich.app/) (self-hosted) | |
 | **Google Play** | [Aurora Store](https://auroraoss.com/) · [F-Droid](https://f-droid.org/) · [Obtainium](https://github.com/ImranR98/Obtainium) (installs/updates APKs straight from GitHub releases) | ⚠️ Banking apps and anything needing Play Integrity can break — keep that in mind |
 | **Google Search** | [SearXNG](https://docs.searxng.org/) (self-hosted) · [Brave Search](https://search.brave.com/) · [DuckDuckGo](https://duckduckgo.com/) | DuckDuckGo results come from Bing |
 | **YouTube** | [Invidious](https://invidious.io/) (self-hosted) · [Materialious](https://github.com/Materialious/Materialious) (Invidious/YouTube frontend, [F-Droid](https://f-droid.org/packages/us.materialio.app/)) · [Flow / FlowTube](https://github.com/Flow-Tube/Flow-Desktop) · [StreamTube](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | |
 | **Google Drive** | [Proton Drive](https://proton.me/drive) · [Tuta Drive](https://tuta.com/drive) · [Nextcloud](https://nextcloud.com/) (self-hosted) | |
-| **Google Keep (notes)** | [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Fossify Notes](https://fossify.org/) · Nextcloud Notes | |
-| **Google Contacts** | [Fossify Contacts](https://fossify.org/) · Nextcloud Contacts | |
-| **Google Messages (SMS)** | [Fossify Messages](https://fossify.org/) · [Signal](https://signal.org/) | |
+| **Google Keep (notes)** | [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Fossify Notes](https://f-droid.org/packages/org.fossify.notes/) · Nextcloud Notes | |
+| **Google Contacts** | [Fossify Contacts](https://f-droid.org/packages/org.fossify.contacts/) · Nextcloud Contacts | |
+| **Google Messages (SMS)** | [Fossify Messages](https://f-droid.org/packages/org.fossify.messages/) · [Signal](https://signal.org/) | |
 | **Google Authenticator (2FA)** | [Ente Auth](https://ente.io/auth/) · [Aegis Authenticator](https://getaegis.app/) · [Proton Authenticator](https://proton.me/authenticator) | |
 | **Google Password Manager** | [Proton Pass](https://proton.me/pass/) · [Bitwarden](https://bitwarden.com/) · [Vaultwarden](https://github.com/dani-garcia/vaultwarden) (self-hosted) · [KeePassXC](https://keepassxc.org/) | |
 | **Google Translate** | [Proton Translate](https://translate.proton.me/) · [LibreTranslate](https://libretranslate.com/) (self-hosted) | |
@@ -37,7 +37,7 @@
 | Microsoft | Replacement | Notes |
 |---|---|---|
 | **Windows** | **Linux** — [CachyOS](https://cachyos.org/) ([my setup](https://github.com/El3ubid/linux-setup)) · [Bazzite](https://bazzite.gg/) · [Fedora](https://fedoraproject.org/) · [Linux Mint](https://linuxmint.com/) · [Zorin OS](https://zorin.com/os/) — or stay on Windows with [my hardening & optimization setup](https://github.com/El3ubid/windows-setup) | |
-| **Microsoft 365 (Word, Excel, PowerPoint)** | [WordCraft](https://github.com/storytold/wordcraft) · [LibreOffice](https://www.libreoffice.org/) · [ONLYOFFICE](https://www.onlyoffice.com/) · [Fossify Documents](https://fossify.org/) (Android) | |
+| **Microsoft 365 (Word, Excel, PowerPoint)** | [WordCraft](https://github.com/storytold/wordcraft) · [LibreOffice](https://www.libreoffice.org/) · [ONLYOFFICE](https://www.onlyoffice.com/) · [Fossify Documents](https://f-droid.org/packages/org.fossify.documents/) (Android) | |
 | **Outlook / Hotmail** | [Proton Mail](https://proton.me/mail) · [Tuta Mail](https://tuta.com/) | |
 | **OneDrive** | [Nextcloud](https://nextcloud.com/) (self-hosted) · [Proton Drive](https://proton.me/drive) · [Tuta Drive](https://tuta.com/drive) | |
 | **Microsoft Edge** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Brave Origin](https://brave.com/origin/) (free for Linux users) · [Ardia](https://ardia.app/) (alpha, usable) · [Helium](https://helium.computer/) | |
@@ -72,7 +72,6 @@
 | **Samsung Health** | [OpenTracks](https://opentracksapp.com/) · [Gadgetbridge](https://gadgetbridge.org/) (wearables) | No real 1:1 for Galaxy Watch ECG/BP features |
 | **Samsung Music / Video** | [Fossify Music Player](https://f-droid.org/packages/org.fossify.musicplayer/) · [Jellyfin](https://jellyfin.org/) (self-hosted) · [Navidrome](https://www.navidrome.org/) (self-hosted) | |
 | **SmartThings** | [Home Assistant](https://www.home-assistant.io/) (self-hosted) | |
-| **Samsung Pay** | ⚠️ Not really replaceable — use your bank's own app | |
 
 ## More Big Tech
 
@@ -80,9 +79,17 @@
 |---|---|---|
 | **Adobe Creative Cloud** | [ArtCraft](https://getartcraft.com/) apps — [PhotoCraft](https://getartcraft.com/apps/photocraft) · [LightCraft](https://getartcraft.com/apps/lightcraft) · [VectorCraft](https://getartcraft.com/apps/vectorcraft) · [DesignCraft](https://getartcraft.com/apps/designcraft) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [EffectCraft](https://getartcraft.com/apps/effectcraft) · [SoundCraft](https://getartcraft.com/apps/soundcraft) · [PdfCraft](https://getartcraft.com/apps/pdfcraft) | Photoshop, Lightroom, Illustrator, InDesign, Premiere Pro, After Effects, Audition, Acrobat |
 | **CapCut** | [Concat](https://github.com/jub0t/Concat) · [concatapp.com](https://concatapp.com/) | Free, open-source video editor for Windows, macOS, Linux & Android — by [jub0t](https://github.com/jub0t) |
-| **DaVinci Resolve** | **Windows only in practice** — on Linux it's [community/AUR-packaged](https://wiki.archlinux.org/title/DaVinci_Resolve), and the free version can't decode H.264/H.265 or encode AAC (Studio or transcode needed). Linux alternatives: [Concat](https://github.com/jub0t/Concat) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [Kdenlive](https://kdenlive.org/) · [Shotcut](https://shotcut.org/) | |
 | **Netflix / paid streaming** | [Stremio](https://www.stremio.com/) · [VyseTV](https://vysetv.cc/) | Instead of paying for Netflix — movies, shows, anime, live TV |
 | **Discord** | [Fluxer](https://fluxer.app/) | |
+
+## Honest exceptions
+
+Not everything has a good replacement. These are things I'm not pretending to replace:
+
+| Exception | Reality | What I do instead |
+|---|---|---|
+| **DaVinci Resolve** | **Windows only in practice** — on Linux it's [community/AUR-packaged](https://wiki.archlinux.org/title/DaVinci_Resolve), and the free version can't decode H.264/H.265 or encode AAC (Studio or transcode needed). | [Concat](https://github.com/jub0t/Concat) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [Kdenlive](https://kdenlive.org/) · [Shotcut](https://shotcut.org/) |
+| **Samsung Pay** | ⚠️ Not really replaceable — NFC payments are tied to the bank and phone | Use your bank's own app |
 
 ## Everyday apps (what I use)
 
