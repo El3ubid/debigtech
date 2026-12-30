@@ -1,8 +1,10 @@
 # debigtech
 
-**Escaping Big Tech — the apps and services I replaced with Linux, open source and self-hosted alternatives on my mini PC.**
+**Escaping Big Tech — the apps and services I replaced with Linux, open source and self-hosted alternatives on my Linux PC, mini PC and Android phone.**
 
 > **My setups:** [Linux setup](https://github.com/El3ubid/linux-setup) · [Windows setup](https://github.com/El3ubid/windows-setup)
+
+**Jump to:** [De-Google](#de-google) · [De-Microsoft](#de-microsoft) · [De-Samsung](#de-samsung) · [More Big Tech](#more-big-tech) · [Honest exceptions](#honest-exceptions) · [Everyday apps](#everyday-apps-what-i-use) · [Patched apps (Morphe)](#patched-apps-morphe) · [Credits](#credits)
 
 ## De-Google
 
@@ -93,22 +95,21 @@ Not everything has a good replacement. These are things I'm not pretending to re
 
 ## Everyday apps (what I use)
 
-| Category | App | Notes |
-|---|---|---|
-| **Browser** | [Ardia](https://ardia.app/) | Alpha but usable — main browser; others in the browser rows above |
-| **File sharing** | [LocalSend](https://localsend.org/) | Open-source AirDrop / Quick Share alternative — local network, no account, no cloud |
-| **Android app store** | [Obtainium](https://github.com/ImranR98/Obtainium) | Gets app updates straight from GitHub releases |
-| **Download manager** | [AB Download Manager](https://abdownloadmanager.com/) · [GitHub](https://github.com/amir1376/ab-download-manager) | Desktop download manager with browser integration |
-| **YouTube / Invidious frontend** | [Materialious](https://github.com/Materialious/Materialious) | Material design client for YouTube & Invidious ([F-Droid](https://f-droid.org/packages/us.materialio.app/)) |
-| **Twitch** | [Xtra](https://github.com/crackededed/Xtra) | Twitch player/browser for Android — actively maintained fork (latest release 2026-12-29; the original AndreyAsadchy/Xtra repo is archived) |
-| **Keyboard** | [WM Keyboard](https://wmkeyboard.app/) · [GitHub](https://github.com/wasi-master/wmkeyboard) | Privacy-first Android keyboard — offline, 600+ languages, themes, addons |
-| **Image tool** | [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | Advanced image editing — crop, filters, OCR, upscaling and much more |
-| **File manager** | [MiXplorer](https://mixplorer.com/) | Best file manager IMO (Android) |
-| **App manager** | [App Manager](https://github.com/MuntashirAkon/AppManager) | Full-featured package manager / viewer for Android ([F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/)) |
-| **Calculator** | [CalcYou](https://github.com/you-apps/CalcYou) | Privacy-focused Material 3 calculator ([F-Droid](https://f-droid.org/packages/net.youapps.calcyou/)) |
-| **Streaming** | [Stremio](https://www.stremio.com/) · [VyseTV](https://vysetv.cc/) | Movies, shows, anime, live TV, music — instead of paying for Netflix |
-| **Media player** | [mpvEx](https://github.com/marlboro-advance/mpvEx) · [VLC](https://www.videolan.org/vlc/) | mpvEx = mpv-based Android player; VLC for everything else |
-
+| Category | App | Platform | Notes |
+|---|---|---|---|
+| **Browser** | [Ardia](https://ardia.app/) | Linux | Alpha but usable — main browser; others in the browser rows above |
+| **File sharing** | [LocalSend](https://localsend.org/) | Both | Open-source AirDrop / Quick Share alternative — local network, no account, no cloud |
+| **Android app store** | [Obtainium](https://github.com/ImranR98/Obtainium) | Android | Gets app updates straight from GitHub releases |
+| **Download manager** | [AB Download Manager](https://abdownloadmanager.com/) · [GitHub](https://github.com/amir1376/ab-download-manager) | Linux | Desktop download manager with browser integration |
+| **YouTube / Invidious frontend** | [Materialious](https://github.com/Materialious/Materialious) | Both | Material design client for YouTube & Invidious ([F-Droid](https://f-droid.org/packages/us.materialio.app/)) |
+| **Twitch** | [Xtra](https://github.com/crackededed/Xtra) | Android | Twitch player/browser for Android — actively maintained fork (latest release 2026-12-29; the original AndreyAsadchy/Xtra repo is archived) |
+| **Keyboard** | [WM Keyboard](https://wmkeyboard.app/) · [GitHub](https://github.com/wasi-master/wmkeyboard) | Android | Privacy-first Android keyboard — offline, 600+ languages, themes, addons |
+| **Image tool** | [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | Android | Advanced image editing — crop, filters, OCR, upscaling and much more |
+| **File manager** | [MiXplorer](https://mixplorer.com/) | Android | Best file manager IMO (Android) |
+| **App manager** | [App Manager](https://github.com/MuntashirAkon/AppManager) | Android | Full-featured package manager / viewer for Android ([F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/)) |
+| **Calculator** | [CalcYou](https://github.com/you-apps/CalcYou) | Android | Privacy-focused Material 3 calculator ([F-Droid](https://f-droid.org/packages/net.youapps.calcyou/)) |
+| **Streaming** | [Stremio](https://www.stremio.com/) · [VyseTV](https://vysetv.cc/) | Both | Movies, shows, anime, live TV, music — instead of paying for Netflix |
+| **Media player** | [mpvEx](https://github.com/marlboro-advance/mpvEx) · [VLC](https://www.videolan.org/vlc/) | Both | mpvEx = mpv-based Android player; VLC for everything else |
 ## Patched apps (Morphe)
 
 > ⚠️ **Risk:** patched apps are re-signed builds from community sources — not official releases. They can break sign-in / Google Play Integrity checks, banking and DRM apps may refuse to run, and **Instagram, TikTok and X can ban accounts** for using modified clients. Use at your own risk and prefer a secondary account on those three.
