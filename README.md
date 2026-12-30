@@ -10,16 +10,16 @@
 |---|---|---|
 | **Android / ChromeOS** | **Linux** — [CachyOS](https://cachyos.org/) ([my setup](https://github.com/El3ubid/linux-setup)) · [Bazzite](https://bazzite.gg/) · [Fedora](https://fedoraproject.org/) · [Linux Mint](https://linuxmint.com/) · [Zorin OS](https://zorin.com/os/) — or Windows with [hardening & optimization](https://github.com/El3ubid/windows-setup) | |
 | **Google Public DNS** | [Cloudflare 1.1.1.1](https://1.1.1.1/) · [AdGuard DNS](https://adguard-dns.io/) · [AdGuard Home](https://adguard.com/adguard-home.html) (self-hosted) | |
-| **Google Chrome** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Brave Origin](https://brave.com/origin/) (free for Linux users) · [Ardia](https://ardia.app/) · [Helium](https://helium.computer/) | |
+| **Google Chrome** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Brave Origin](https://brave.com/origin/) (free for Linux users) · [Ardia](https://ardia.app/) (alpha, usable) · [Helium](https://helium.computer/) | |
 | **Gemini** | [DeepSeek](https://chat.deepseek.com/) · [OpenCode](https://opencode.ai/) (coding agent) · [Proton Lumo](https://lumo.proton.me/) · [Duck.ai](https://duck.ai/) · [Brave Leo](https://brave.com/leo/) | |
 | **Gmail** | [Proton Mail](https://proton.me/mail) · [Tuta Mail](https://tuta.com/) | |
 | **Google Calendar** | [Proton Calendar](https://proton.me/calendar) · [Tuta Calendar](https://tuta.com/calendar) · [Fossify Calendar](https://fossify.org/) (Android) | |
 | **Google Docs** | [WordCraft](https://github.com/storytold/wordcraft) · [LibreOffice](https://www.libreoffice.org/) · [ONLYOFFICE](https://www.onlyoffice.com/) · [Fossify Documents](https://fossify.org/) (Android) | |
 | **Google Maps** | Modified [Morphe](https://morphe.software/) patch — [bearinmind patches: Ungoogled Maps](https://github.com/bearinmindcat/morphe-patches) on Android (40 patches; supports MicroG-RE) · web app in browser: [OpenStreetMap](https://www.openstreetmap.org/) | |
 | **Google Photos** | [Ente Photos](https://ente.io/) · [Immich](https://immich.app/) (self-hosted) | |
-| **Google Play** | [Aurora Store](https://auroraoss.com/) · [F-Droid](https://f-droid.org/) | ⚠️ Banking apps and anything needing Play Integrity can break — keep that in mind |
+| **Google Play** | [Aurora Store](https://auroraoss.com/) · [F-Droid](https://f-droid.org/) · [Obtainium](https://github.com/ImranR98/Obtainium) (installs/updates APKs straight from GitHub releases) | ⚠️ Banking apps and anything needing Play Integrity can break — keep that in mind |
 | **Google Search** | [SearXNG](https://docs.searxng.org/) (self-hosted) · [Brave Search](https://search.brave.com/) · [DuckDuckGo](https://duckduckgo.com/) | DuckDuckGo results come from Bing |
-| **YouTube** | [Invidious](https://invidious.io/) (self-hosted) · [Flow / FlowTube](https://github.com/Flow-Tube/Flow-Desktop) · [StreamTube](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | |
+| **YouTube** | [Invidious](https://invidious.io/) (self-hosted) · [Materialious](https://github.com/Materialious/Materialious) (Invidious/YouTube frontend, [F-Droid](https://f-droid.org/packages/us.materialio.app/)) · [Flow / FlowTube](https://github.com/Flow-Tube/Flow-Desktop) · [StreamTube](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | |
 | **Google Drive** | [Proton Drive](https://proton.me/drive) · [Tuta Drive](https://tuta.com/drive) · [Nextcloud](https://nextcloud.com/) (self-hosted) | |
 | **Google Keep (notes)** | [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Fossify Notes](https://fossify.org/) · Nextcloud Notes | |
 | **Google Contacts** | [Fossify Contacts](https://fossify.org/) · Nextcloud Contacts | |
@@ -40,7 +40,7 @@
 | **Microsoft 365 (Word, Excel, PowerPoint)** | [WordCraft](https://github.com/storytold/wordcraft) · [LibreOffice](https://www.libreoffice.org/) · [ONLYOFFICE](https://www.onlyoffice.com/) · [Fossify Documents](https://fossify.org/) (Android) | |
 | **Outlook / Hotmail** | [Proton Mail](https://proton.me/mail) · [Tuta Mail](https://tuta.com/) | |
 | **OneDrive** | [Nextcloud](https://nextcloud.com/) (self-hosted) · [Proton Drive](https://proton.me/drive) · [Tuta Drive](https://tuta.com/drive) | |
-| **Microsoft Edge** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Brave Origin](https://brave.com/origin/) (free for Linux users) · [Ardia](https://ardia.app/) · [Helium](https://helium.computer/) | |
+| **Microsoft Edge** | [Firefox](https://www.mozilla.org/firefox/) · [Zen](https://zen-browser.app/) · [Brave](https://brave.com/) · [Brave Origin](https://brave.com/origin/) (free for Linux users) · [Ardia](https://ardia.app/) (alpha, usable) · [Helium](https://helium.computer/) | |
 | **Bing / Copilot** | [SearXNG](https://docs.searxng.org/) (self-hosted) · [Brave Search](https://search.brave.com/) · [DuckDuckGo](https://duckduckgo.com/) · [DeepSeek](https://chat.deepseek.com/) · [OpenCode](https://opencode.ai/) · [Proton Lumo](https://lumo.proton.me/) · [Duck.ai](https://duck.ai/) · [Brave Leo](https://brave.com/leo/) | |
 | **OneNote** | [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Logseq](https://logseq.com/) | |
 | **Microsoft To Do** | [Vikunja](https://vikunja.io/) (self-hosted) · [Tasks.org](https://tasks.org/) | |
@@ -62,12 +62,13 @@
 | **Samsung Calendar** | [Fossify Calendar](https://f-droid.org/packages/org.fossify.calendar/) · [Proton Calendar](https://proton.me/calendar) · [Tuta Calendar](https://tuta.com/calendar) | |
 | **Samsung Messages** | [Fossify Messages](https://f-droid.org/packages/org.fossify.messages/) · [Signal](https://signal.org/) | |
 | **Samsung Phone / Contacts** | [Fossify Phone](https://f-droid.org/packages/org.fossify.phone/) · [Fossify Contacts](https://f-droid.org/packages/org.fossify.contacts/) · [Nextcloud Contacts](https://nextcloud.com/) | |
-| **Samsung My Files** | [Fossify File Manager](https://f-droid.org/packages/org.fossify.filemanager/) · [Material Files](https://f-droid.org/packages/me.zhanghai.android.files) | |
+| **Samsung My Files** | [MiXplorer](https://mixplorer.com/) · [Fossify File Manager](https://f-droid.org/packages/org.fossify.filemanager/) · [Material Files](https://f-droid.org/packages/me.zhanghai.android.files) | MiXplorer is my pick |
 | **Samsung Internet** | [Firefox](https://www.mozilla.org/en-US/firefox/browsers/mobile/android/) · [Brave](https://brave.com/download/) · [IronFox](https://ironfoxoss.org/) · [Cromite](https://cromite.org/) | |
-| **Samsung Keyboard** | [HeliBoard](https://f-droid.org/packages/helium314.keyboard/) · [FUTO Keyboard](https://keyboard.futo.org/) | |
+| **Samsung Keyboard** | [WM Keyboard](https://wmkeyboard.app/) · [HeliBoard](https://f-droid.org/packages/helium314.keyboard/) · [FUTO Keyboard](https://keyboard.futo.org/) | WM Keyboard is my pick |
+| **Quick Share / Nearby Share** | [LocalSend](https://localsend.org/) (cross-platform AirDrop / Quick Share alternative — local Wi-Fi, no account) | |
 | **Samsung Pass** | [Proton Pass](https://proton.me/pass/) · [Bitwarden](https://bitwarden.com/) · [KeePassDX](https://f-droid.org/packages/com.kunzisoft.keepass.libre/) | |
 | **Bixby** | [DeepSeek](https://chat.deepseek.com/) · [Proton Lumo](https://lumo.proton.me/) · [Duck.ai](https://duck.ai/) · [Brave Leo](https://brave.com/leo/) | |
-| **Galaxy Store** | [Aurora Store](https://f-droid.org/packages/com.aurora.store/) · [F-Droid](https://f-droid.org/) | |
+| **Galaxy Store** | [Aurora Store](https://f-droid.org/packages/com.aurora.store/) · [F-Droid](https://f-droid.org/) · [Obtainium](https://github.com/ImranR98/Obtainium) | |
 | **Samsung Health** | [OpenTracks](https://opentracksapp.com/) · [Gadgetbridge](https://gadgetbridge.org/) (wearables) | No real 1:1 for Galaxy Watch ECG/BP features |
 | **Samsung Music / Video** | [Fossify Music Player](https://f-droid.org/packages/org.fossify.musicplayer/) · [Jellyfin](https://jellyfin.org/) (self-hosted) · [Navidrome](https://www.navidrome.org/) (self-hosted) | |
 | **SmartThings** | [Home Assistant](https://www.home-assistant.io/) (self-hosted) | |
@@ -81,7 +82,26 @@
 | **Adobe Creative Cloud** | [ArtCraft](https://getartcraft.com/) apps — [PhotoCraft](https://getartcraft.com/apps/photocraft) · [LightCraft](https://getartcraft.com/apps/lightcraft) · [VectorCraft](https://getartcraft.com/apps/vectorcraft) · [DesignCraft](https://getartcraft.com/apps/designcraft) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [EffectCraft](https://getartcraft.com/apps/effectcraft) · [SoundCraft](https://getartcraft.com/apps/soundcraft) · [PdfCraft](https://getartcraft.com/apps/pdfcraft) | Photoshop, Lightroom, Illustrator, InDesign, Premiere Pro, After Effects, Audition, Acrobat |
 | **CapCut** | [Concat](https://concat.app/) | Video editor |
 | **DaVinci Resolve** | **Windows only in practice** — on Linux it's [community/AUR-packaged](https://wiki.archlinux.org/title/DaVinci_Resolve), and the free version can't decode H.264/H.265 or encode AAC (Studio or transcode needed). Linux alternatives: [Concat](https://concat.app/) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [Kdenlive](https://kdenlive.org/) · [Shotcut](https://shotcut.org/) | |
+| **Netflix / paid streaming** | [Stremio](https://www.stremio.com/) · [VyseTV](https://vysetv.cc/) | Instead of paying for Netflix — movies, shows, anime, live TV |
 | **Discord** | [Fluxer](https://fluxer.app/) | |
+
+## Everyday apps (what I use)
+
+| Category | App | Notes |
+|---|---|---|
+| **Browser** | [Ardia](https://ardia.app/) | Alpha but usable — main browser; others in the browser rows above |
+| **File sharing** | [LocalSend](https://localsend.org/) | Open-source AirDrop / Quick Share alternative — local network, no account, no cloud |
+| **Android app store** | [Obtainium](https://github.com/ImranR98/Obtainium) | Gets app updates straight from GitHub releases |
+| **Download manager** | [AB Download Manager](https://abdownloadmanager.com/) · [GitHub](https://github.com/amir1376/ab-download-manager) | Desktop download manager with browser integration |
+| **YouTube / Invidious frontend** | [Materialious](https://github.com/Materialious/Materialious) | Material design client for YouTube & Invidious ([F-Droid](https://f-droid.org/packages/us.materialio.app/)) |
+| **Twitch** | [Xtra](https://github.com/AndreyAsadchy/Xtra) | Twitch player/browser for Android — ⚠️ last release 2021 (unmaintained, may break) |
+| **Keyboard** | [WM Keyboard](https://wmkeyboard.app/) · [GitHub](https://github.com/wasi-master/wmkeyboard) | Privacy-first Android keyboard — offline, 600+ languages, themes, addons |
+| **Image tool** | [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | Advanced image editing — crop, filters, OCR, upscaling and much more |
+| **File manager** | [MiXplorer](https://mixplorer.com/) | Best file manager IMO (Android) |
+| **App manager** | [App Manager](https://github.com/MuntashirAkon/AppManager) | Full-featured package manager / viewer for Android ([F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/)) |
+| **Calculator** | [CalcYou](https://github.com/you-apps/CalcYou) | Privacy-focused Material 3 calculator ([F-Droid](https://f-droid.org/packages/net.youapps.calcyou/)) |
+| **Streaming** | [Stremio](https://www.stremio.com/) · [VyseTV](https://vysetv.cc/) | Movies, shows, anime, live TV, music — instead of paying for Netflix |
+| **Media player** | [mpvEx](https://github.com/marlboro-advance/mpvEx) · [VLC](https://www.videolan.org/vlc/) | mpvEx = mpv-based Android player; VLC for everything else |
 
 ## Patched apps (Morphe)
 
@@ -97,6 +117,7 @@
 | **TikTok** | [bearinmind patches](https://github.com/bearinmindcat/morphe-patches) · [HushFeed](https://github.com/SysAdminDoc/HushFeed) | Feed filtering, playback and download controls |
 | **Google Maps** | [bearinmind patches: Ungoogled Maps](https://github.com/bearinmindcat/morphe-patches) | 40 patches — ad/sponsored pins, offline maps, speed & Flock cameras, AMOLED black; also in De-Google |
 | **Gmail · Google Photos · Google Translate · Waze** | [bearinmind patches](https://github.com/bearinmindcat/morphe-patches) | |
+| **Pinterest** | [southstar patches](https://github.com/southstar21dev/southstar21-patches) | 2 patches (app v14.47.0) — floating bar, Material3E / Liquid Glass, ad-blocking |
 | **Gboard** | [Gboard patches](https://github.com/jasonwu1994/Gboard-patches) | |
 | **Proton Mail · Proton VPN** | [hxreborn patches](https://github.com/hxreborn/morphe-patches) | Plus Viber, BeReal, MovieBox and more |
 
