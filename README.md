@@ -72,7 +72,7 @@
 | **Samsung Health** | [OpenTracks](https://opentracksapp.com/) · [Gadgetbridge](https://gadgetbridge.org/) (wearables) | No real 1:1 for Galaxy Watch ECG/BP features |
 | **Samsung Music / Video** | [Fossify Music Player](https://f-droid.org/packages/org.fossify.musicplayer/) · [Jellyfin](https://jellyfin.org/) (self-hosted) · [Navidrome](https://www.navidrome.org/) (self-hosted) | |
 | **SmartThings** | [Home Assistant](https://www.home-assistant.io/) (self-hosted) | |
-| **Samsung DeX** | **Linux** — [CachyOS](https://cachyos.org/) ([my setup](https://github.com/El3ubid/linux-setup)) with a dock/monitor | |
+| **Samsung DeX** | ⚠️ No real 1:1 replacement — DeX turns the *phone* into a desktop; a [CachyOS](https://cachyos.org/) PC with a dock is a different thing. Closest options: Android's built-in desktop windowing (Android 15+, supported phones like Pixel 8+ over USB-C DisplayPort) or just use a Linux PC for desktop work | Not the same use case — kept here for honesty |
 | **Samsung Pay** | ⚠️ Not really replaceable — use your bank's own app | |
 
 ## More Big Tech
