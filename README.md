@@ -63,7 +63,7 @@
 | **Samsung Messages** | [Fossify Messages](https://f-droid.org/packages/org.fossify.messages/) · [Signal](https://signal.org/) | |
 | **Samsung Phone / Contacts** | [Fossify Phone](https://f-droid.org/packages/org.fossify.phone/) · [Fossify Contacts](https://f-droid.org/packages/org.fossify.contacts/) · [Nextcloud Contacts](https://nextcloud.com/) | |
 | **Samsung My Files** | [MiXplorer](https://mixplorer.com/) · [Fossify File Manager](https://f-droid.org/packages/org.fossify.filemanager/) · [Material Files](https://f-droid.org/packages/me.zhanghai.android.files) | MiXplorer is my pick |
-| **Samsung Internet** | [Firefox](https://www.mozilla.org/en-US/firefox/browsers/mobile/android/) · [Brave](https://brave.com/download/) · [IronFox](https://ironfoxoss.org/) · [Cromite](https://cromite.org/) | |
+| **Samsung Internet** | [Firefox](https://www.mozilla.org/en-US/firefox/browsers/mobile/android/) · [Brave](https://brave.com/download/) · [IronFox](https://ironfoxoss.org/) · [Cromite](https://github.com/uazo/cromite) | |
 | **Samsung Keyboard** | [WM Keyboard](https://wmkeyboard.app/) · [HeliBoard](https://f-droid.org/packages/helium314.keyboard/) · [FUTO Keyboard](https://keyboard.futo.org/) | WM Keyboard is my pick |
 | **Quick Share / Nearby Share** | [LocalSend](https://localsend.org/) (cross-platform AirDrop / Quick Share alternative — local Wi-Fi, no account) | |
 | **Samsung Pass** | [Proton Pass](https://proton.me/pass/) · [Bitwarden](https://bitwarden.com/) · [KeePassDX](https://f-droid.org/packages/com.kunzisoft.keepass.libre/) | |
