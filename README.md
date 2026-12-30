@@ -80,8 +80,8 @@
 | Big Tech | Replacement | Notes |
 |---|---|---|
 | **Adobe Creative Cloud** | [ArtCraft](https://getartcraft.com/) apps — [PhotoCraft](https://getartcraft.com/apps/photocraft) · [LightCraft](https://getartcraft.com/apps/lightcraft) · [VectorCraft](https://getartcraft.com/apps/vectorcraft) · [DesignCraft](https://getartcraft.com/apps/designcraft) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [EffectCraft](https://getartcraft.com/apps/effectcraft) · [SoundCraft](https://getartcraft.com/apps/soundcraft) · [PdfCraft](https://getartcraft.com/apps/pdfcraft) | Photoshop, Lightroom, Illustrator, InDesign, Premiere Pro, After Effects, Audition, Acrobat |
-| **CapCut** | [Concat](https://concat.app/) | Video editor |
-| **DaVinci Resolve** | **Windows only in practice** — on Linux it's [community/AUR-packaged](https://wiki.archlinux.org/title/DaVinci_Resolve), and the free version can't decode H.264/H.265 or encode AAC (Studio or transcode needed). Linux alternatives: [Concat](https://concat.app/) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [Kdenlive](https://kdenlive.org/) · [Shotcut](https://shotcut.org/) | |
+| **CapCut** | [Concat](https://github.com/jub0t/Concat) · [concatapp.com](https://concatapp.com/) | Free, open-source video editor for Windows, macOS, Linux & Android — by [jub0t](https://github.com/jub0t) |
+| **DaVinci Resolve** | **Windows only in practice** — on Linux it's [community/AUR-packaged](https://wiki.archlinux.org/title/DaVinci_Resolve), and the free version can't decode H.264/H.265 or encode AAC (Studio or transcode needed). Linux alternatives: [Concat](https://github.com/jub0t/Concat) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [Kdenlive](https://kdenlive.org/) · [Shotcut](https://shotcut.org/) | |
 | **Netflix / paid streaming** | [Stremio](https://www.stremio.com/) · [VyseTV](https://vysetv.cc/) | Instead of paying for Netflix — movies, shows, anime, live TV |
 | **Discord** | [Fluxer](https://fluxer.app/) | |
 
@@ -125,12 +125,29 @@ Get [Morphe Manager](https://morphe.software) first, then add each source via *A
 
 ## Credits
 
-None of this is my work — I just collected what I use and what replaces Big Tech. Huge thanks to everyone building and maintaining the projects linked here. Special credit to the Android patching side:
+None of this is my work — I just collected what I use and what replaces Big Tech. Credit goes to the people who actually build these tools. If I missed someone, open an issue/PR and I'll add them.
 
-- [Morphe](https://morphe.software/) and the [morphe-patches](https://github.com/MorpheApp/morphe-patches) / [morphe-manager](https://github.com/MorpheApp/morphe-manager) maintainers
-- [bearinmind patches](https://github.com/bearinmindcat/morphe-patches) — Ungoogled Maps, Gmail, Google Photos, Translate, Waze, TikTok, Samsung apps
-- [browzomje patches](https://github.com/browzomje/browzomje-patches) — Pinterest
-- [Piko](https://github.com/crimera/piko) — X / Twitter, Instagram
-- [HushGram](https://github.com/SysAdminDoc/HushGram) and [HushFeed](https://github.com/SysAdminDoc/HushFeed)
-- [hxreborn patches](https://github.com/hxreborn/morphe-patches) and [Gboard patches](https://github.com/jasonwu1994/Gboard-patches)
-- Every developer behind the apps, distros, browsers, self-hosted software and patch sources linked above
+### ArtCraft — by [storytold](https://github.com/storytold)
+- **[ArtCraft](https://getartcraft.com/)** · **[storytold/artcraft](https://github.com/storytold/artcraft)** (44.6k ★) — "the IDE for artists" and 18 open-source creative apps written in Rust:
+  - [PhotoCraft](https://getartcraft.com/apps/photocraft) (Photoshop) · [LightCraft](https://getartcraft.com/apps/lightcraft) (Lightroom) · [VectorCraft](https://getartcraft.com/apps/vectorcraft) (Illustrator) · [DesignCraft](https://getartcraft.com/apps/designcraft) (InDesign) · [FilmCraft](https://getartcraft.com/apps/filmcraft) (Premiere Pro) · [EffectCraft](https://getartcraft.com/apps/effectcraft) (After Effects) · [SoundCraft](https://getartcraft.com/apps/soundcraft) (Audition) · [PdfCraft](https://getartcraft.com/apps/pdfcraft) (Acrobat) · [WordCraft](https://github.com/storytold/wordcraft) (Word)
+  - …plus AniCraft, CADCraft, Craft Anything, DeckCraft, FigCraft, GridCraft, MaterialCraft, StencilCraft and TextureCraft
+  - [craft-launcher](https://github.com/storytold/craft-launcher) (installer/updater) · [craft.wiki](https://craft.wiki)
+
+### Concat — by [jub0t](https://github.com/jub0t)
+- **[Concat](https://github.com/jub0t/Concat)** (30.6k ★, AGPL-3.0) · **[concatapp.com](https://concatapp.com/)** — free, open-source CapCut alternative for Windows, macOS, Linux and Android
+
+### Morphe and patch authors
+- [Morphe](https://morphe.software/), [Morphe patches](https://github.com/MorpheApp/morphe-patches) and [Morphe Manager](https://github.com/MorpheApp/morphe-manager) — the patching framework and official YouTube / YouTube Music / Reddit patches
+- [bearinmind](https://github.com/bearinmindcat/morphe-patches) — Ungoogled Maps, Gmail, Google Photos, Google Translate, Waze, TikTok, Samsung apps
+- [browzomje](https://github.com/browzomje/browzomje-patches) — Pinterest
+- [Piko](https://github.com/crimera/piko) (crimera and contributors) — X / Twitter, NewX and Instagram
+- [SysAdminDoc](https://github.com/SysAdminDoc) — HushGram (Instagram) and HushFeed (TikTok)
+- [hxreborn](https://github.com/hxreborn/morphe-patches) — Proton Mail, Proton VPN and more
+- [jasonwu1994](https://github.com/jasonwu1994/Gboard-patches) — Gboard
+
+### Apps and other projects
+- **Linux & desktop:** [CachyOS](https://cachyos.org/) team, [KDE](https://kde.org/), [LibreOffice](https://www.libreoffice.org/), [ONLYOFFICE](https://www.onlyoffice.com/), [Kdenlive](https://kdenlive.org/), [Shotcut](https://shotcut.org/), [VideoLAN / VLC](https://www.videolan.org/vlc/), [Caelestia](https://github.com/caelestia)
+- **Browsers:** [Mozilla Firefox](https://www.mozilla.org/firefox/), [Brave](https://brave.com/), [Zen](https://zen-browser.app/), [Ardia](https://ardia.app/), [Helium](https://helium.computer/), [IronFox](https://ironfoxoss.org/), [Cromite](https://github.com/uazo/cromite) (uazo), [FUTO Keyboard](https://keyboard.futo.org/), [HeliBoard](https://github.com/HeliBorg/HeliBoard)
+- **Everyday apps:** [LocalSend](https://localsend.org/) team · [Obtainium](https://github.com/ImranR98/Obtainium) (ImranR98) · [AB Download Manager](https://github.com/amir1376/ab-download-manager) (amir1376) · [Materialious](https://github.com/Materialious/Materialious) · [Xtra](https://github.com/crackededed/Xtra) (original by AndreyAsadchy, maintained by crackededed) · [WM Keyboard](https://github.com/wasi-master/wmkeyboard) (wasi-master) · [Image Toolbox](https://github.com/T8RIN/ImageToolbox) (T8RIN) · [MiXplorer](https://mixplorer.com/) (Hootan Parsa) · [App Manager](https://github.com/MuntashirAkon/AppManager) (Muntashir Al-Islam) · [CalcYou](https://github.com/you-apps/CalcYou) (you-apps) · [Stremio](https://www.stremio.com/) · [VyseTV](https://github.com/ayman700-UX/VyseTV) (ayman700-UX) · [mpvEx](https://github.com/marlboro-advance/mpvEx) (marlboro-advance) · [Flow](https://github.com/Flow-Tube/Flow-Desktop) (Flow-Tube) · [StreamTube](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) (Avaneesh Inamdar) · [Limusic](https://github.com/SimoHypers/limusic) (SimoHypers)
+- **Privacy & self-hosted:** [Proton](https://proton.me/), [Tuta](https://tuta.com/), [Ente](https://ente.io/), [Signal](https://signal.org/), [Nextcloud](https://nextcloud.com/), [Immich](https://immich.app/), [Jellyfin](https://jellyfin.org/), [Navidrome](https://www.navidrome.org/), [Home Assistant](https://www.home-assistant.io/), [SearXNG](https://docs.searxng.org/), [Invidious](https://invidious.io/), [FreshRSS](https://freshrss.org/), [Miniflux](https://miniflux.app/), [LibreTranslate](https://libretranslate.com/), [AdGuard Home](https://adguard.com/adguard-home.html), [Vikunja](https://vikunja.io/), [Zulip](https://zulip.com/), [Jitsi](https://jitsi.org/), [Element](https://element.io/), [Vaultwarden](https://github.com/dani-garcia/vaultwarden)
+- **Android & debloating:** [GrapheneOS](https://grapheneos.org/), [LineageOS](https://lineageos.org/), [F-Droid](https://f-droid.org/), [Aurora Store](https://auroraoss.com/), [Universal Android Debloater NG](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation), [Fossify](https://fossify.org/), [Gadgetbridge](https://gadgetbridge.org/), [OpenTracks](https://opentracksapp.com/)
