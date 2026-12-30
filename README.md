@@ -50,12 +50,37 @@
 | **Skype** | [Signal](https://signal.org/) · [Element / Matrix](https://element.io/) · [Jitsi Meet](https://jitsi.org/) | |
 | **PowerShell / Windows Terminal** | foot + fish on Linux (already what I use) | |
 
+## De-Samsung
+
+| Samsung | Replacement | Notes |
+|---|---|---|
+| **One UI / phone software** | Can't be replaced on Samsung hardware — debloat with [Universal Android Debloater NG](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) (ADB, no root) and swap the apps below; full switch means [GrapheneOS](https://grapheneos.org/) (Pixel only) or [LineageOS](https://lineageos.org/) | [bearinmind Morphe patches](https://github.com/bearinmindcat/morphe-patches) also cover 30+ Samsung apps (Gallery, Internet, Keyboard, Notes…) |
+| **Samsung Account** | No account — keep it local and sync with [Nextcloud](https://nextcloud.com/) (self-hosted) · [Proton](https://proton.me/) · [Ente](https://ente.io/) · [Immich](https://immich.app/) | |
+| **Samsung Cloud** | [Nextcloud](https://nextcloud.com/) (self-hosted) · [Proton Drive](https://proton.me/drive) · [Tuta Drive](https://tuta.com/drive) · [Ente Photos](https://ente.io/) · [Immich](https://immich.app/) | |
+| **Samsung Notes** | [Obsidian](https://obsidian.md/) · [Joplin](https://joplinapp.org/) · [Fossify Notes](https://f-droid.org/packages/org.fossify.notes/) · Nextcloud Notes · [Logseq](https://logseq.com/) | |
+| **Samsung Gallery** | [Fossify Gallery](https://f-droid.org/packages/org.fossify.gallery/) · [Ente Photos](https://ente.io/) · [Immich](https://immich.app/) | |
+| **Samsung Calendar** | [Fossify Calendar](https://f-droid.org/packages/org.fossify.calendar/) · [Proton Calendar](https://proton.me/calendar) · [Tuta Calendar](https://tuta.com/calendar) | |
+| **Samsung Messages** | [Fossify Messages](https://f-droid.org/packages/org.fossify.messages/) · [Signal](https://signal.org/) | |
+| **Samsung Phone / Contacts** | [Fossify Phone](https://f-droid.org/packages/org.fossify.phone/) · [Fossify Contacts](https://f-droid.org/packages/org.fossify.contacts/) · [Nextcloud Contacts](https://nextcloud.com/) | |
+| **Samsung My Files** | [Fossify File Manager](https://f-droid.org/packages/org.fossify.filemanager/) · [Material Files](https://f-droid.org/packages/me.zhanghai.android.files) | |
+| **Samsung Internet** | [Firefox](https://www.mozilla.org/en-US/firefox/browsers/mobile/android/) · [Brave](https://brave.com/download/) · [IronFox](https://ironfoxoss.org/) · [Cromite](https://cromite.org/) | |
+| **Samsung Keyboard** | [HeliBoard](https://f-droid.org/packages/helium314.keyboard/) · [FUTO Keyboard](https://keyboard.futo.org/) | |
+| **Samsung Pass** | [Proton Pass](https://proton.me/pass/) · [Bitwarden](https://bitwarden.com/) · [KeePassDX](https://f-droid.org/packages/com.kunzisoft.keepass.libre/) | |
+| **Bixby** | [DeepSeek](https://chat.deepseek.com/) · [Proton Lumo](https://lumo.proton.me/) · [Duck.ai](https://duck.ai/) · [Brave Leo](https://brave.com/leo/) | |
+| **Galaxy Store** | [Aurora Store](https://f-droid.org/packages/com.aurora.store/) · [F-Droid](https://f-droid.org/) | |
+| **Samsung Health** | [OpenTracks](https://opentracksapp.com/) · [Gadgetbridge](https://gadgetbridge.org/) (wearables) | No real 1:1 for Galaxy Watch ECG/BP features |
+| **Samsung Music / Video** | [Fossify Music Player](https://f-droid.org/packages/org.fossify.musicplayer/) · [Jellyfin](https://jellyfin.org/) (self-hosted) · [Navidrome](https://www.navidrome.org/) (self-hosted) | |
+| **SmartThings** | [Home Assistant](https://www.home-assistant.io/) (self-hosted) | |
+| **Samsung DeX** | **Linux** — [CachyOS](https://cachyos.org/) ([my setup](https://github.com/El3ubid/linux-setup)) with a dock/monitor | |
+| **Samsung Pay** | ⚠️ Not really replaceable — use your bank's own app | |
+
 ## More Big Tech
 
 | Big Tech | Replacement | Notes |
 |---|---|---|
 | **Adobe Creative Cloud** | [ArtCraft](https://getartcraft.com/) apps — [PhotoCraft](https://getartcraft.com/apps/photocraft) · [LightCraft](https://getartcraft.com/apps/lightcraft) · [VectorCraft](https://getartcraft.com/apps/vectorcraft) · [DesignCraft](https://getartcraft.com/apps/designcraft) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [EffectCraft](https://getartcraft.com/apps/effectcraft) · [SoundCraft](https://getartcraft.com/apps/soundcraft) · [PdfCraft](https://getartcraft.com/apps/pdfcraft) | Photoshop, Lightroom, Illustrator, InDesign, Premiere Pro, After Effects, Audition, Acrobat |
 | **CapCut** | [Concat](https://concat.app/) | Video editor |
+| **DaVinci Resolve** | **Windows only in practice** — on Linux it's [community/AUR-packaged](https://wiki.archlinux.org/title/DaVinci_Resolve), and the free version can't decode H.264/H.265 or encode AAC (Studio or transcode needed). Linux alternatives: [Concat](https://concat.app/) · [FilmCraft](https://getartcraft.com/apps/filmcraft) · [Kdenlive](https://kdenlive.org/) · [Shotcut](https://shotcut.org/) | |
 | **Discord** | [Fluxer](https://fluxer.app/) | |
 
 ## Patched apps (Morphe)
