@@ -117,7 +117,7 @@
 | **TikTok** | [bearinmind patches](https://github.com/bearinmindcat/morphe-patches) · [HushFeed](https://github.com/SysAdminDoc/HushFeed) | Feed filtering, playback and download controls |
 | **Google Maps** | [bearinmind patches: Ungoogled Maps](https://github.com/bearinmindcat/morphe-patches) | 40 patches — ad/sponsored pins, offline maps, speed & Flock cameras, AMOLED black; also in De-Google |
 | **Gmail · Google Photos · Google Translate · Waze** | [bearinmind patches](https://github.com/bearinmindcat/morphe-patches) | |
-| **Pinterest** | [southstar patches](https://github.com/southstar21dev/southstar21-patches) | 2 patches (app v14.47.0) — floating bar, Material3E / Liquid Glass, ad-blocking |
+| **Pinterest** | [browzomje patches](https://github.com/browzomje/browzomje-patches) | The one I use — 41 patches (app v14.39–14.47): disable ads & third-party trackers, Google Engage off, pin/board/video downloads, quick save to profile, link sanitizing, hide comments/nav buttons, set pin as wallpaper |
 | **Gboard** | [Gboard patches](https://github.com/jasonwu1994/Gboard-patches) | |
 | **Proton Mail · Proton VPN** | [hxreborn patches](https://github.com/hxreborn/morphe-patches) | Plus Viber, BeReal, MovieBox and more |
 
